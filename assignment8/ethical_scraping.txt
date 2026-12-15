@@ -1,0 +1,34 @@
+Task 5: Ethical Web Scraping
+
+Source: https://en.wikipedia.org/robots.txt
+
+Restricted Sections:
+
+Wikipedia restricts automated crawling of several
+areas, including:
+
+- /w/
+- /api/
+- /wiki/Special:
+- /wiki/Wikipedia:Articles_for_deletion/
+
+Some paths have specific exceptions.
+
+User-Agent Rules:
+
+Wikipedia applies different rules to different
+automated crawlers.
+
+MJ12bot and HTTrack are prohibited from crawling
+the website.
+
+SemrushBot has a crawl-delay of five seconds.
+
+Reflection:
+
+The robots.txt file communicates a website owner's
+preferences regarding automated crawling. Respecting
+these rules helps prevent excessive server requests
+and promotes responsible data collection. Developers
+should also review website terms of service before
+scraping.
