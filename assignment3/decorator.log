@@ -1,0 +1,12 @@
+function: greet
+positional parameters: none
+keyword parameters: none
+return: None
+function: check_args
+positional parameters: [1, 'apple', True]
+keyword parameters: none
+return: True
+function: get_decorator
+positional parameters: none
+keyword parameters: {'name': 'Alice', 'active': True}
+return: <function logger_decorator at 0x000002144A5A3E20>
