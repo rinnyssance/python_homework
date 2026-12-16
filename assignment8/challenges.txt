@@ -1,0 +1,13 @@
+One challenge I encountered was navigating the updated
+OWASP website to locate the security risk descriptions.
+
+I also encountered an indentation error involving the
+finally statement, which I corrected.
+
+Another challenge was understanding how Selenium opens
+and closes browser sessions. I added an input statement
+to keep the browser open while inspecting the page.
+
+These challenges helped me understand how changes in
+website structure and code execution can affect the
+reliability of web scraping.
